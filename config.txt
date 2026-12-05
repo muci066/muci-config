@@ -4,5 +4,9 @@
 启动器页面公告弹窗按钮1-"确认"
 启动器页面公告弹窗按钮2-"退出"
 
+启动器页面登录视频
+1.（默认）https://cloudreve.infinitex.icu/f/J8gF6/%E3%80%8A%E6%98%8E%E6%9C%AB%E4%B8%87%E9%87%8C%E8%A1%8C-%E4%B8%8E%E6%BB%A1%E7%A9%97%E5%90%8C%E8%A1%8C%E7%9A%84%E5%8D%81%E5%B9%B4%E3%80%8B.mp4
+2.（备选）https://cloudreve.infinitex.icu/f/Q5qc8/%E8%89%AF%E7%A9%97PV.mp4
+
 面板内默认材质1名称-"暮辞综合客户端材质"
 面板内默认材质下载链接1-"https://cloudreve.infinitex.icu/f/d/gmyID/%E6%9A%AE%E8%BE%9E%E7%BB%BC%E5%90%88%E6%9D%90%E8%B4%A8%E5%8C%85.zip"
