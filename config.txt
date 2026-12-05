@@ -5,4 +5,4 @@
 启动器页面公告弹窗按钮2-"退出"
 
 面板内默认材质1名称-"暮辞综合客户端材质"
-面板内默认材质下载链接1-"https://example.com/material1.zip"
+面板内默认材质下载链接1-"https://cloudreve.infinitex.icu/f/d/gmyID/%E6%9A%AE%E8%BE%9E%E7%BB%BC%E5%90%88%E6%9D%90%E8%B4%A8%E5%8C%85.zip"
