@@ -13,6 +13,6 @@
 面板内默认材质下载链接1-"https://cloudreve.infinitex.icu/f/d/gmyID/%E6%9A%AE%E8%BE%9E%E7%BB%BC%E5%90%88%E6%9D%90%E8%B4%A8%E5%8C%85.zip"
 
 定制资源
-1.名称-"猫"
+1.名称-"测试"
 下载链接-"https://..."
 密码-"123456"
